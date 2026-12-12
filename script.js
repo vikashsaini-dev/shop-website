@@ -200,3 +200,38 @@ backToTop.addEventListener("click", function() {
     });
 
 });
+
+const reviewForm = document.querySelector("#review-form");
+
+if (reviewForm) {
+    reviewForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = reviewForm.querySelector('input').value.trim();
+        const rating = reviewForm.querySelector('select').value;
+        const review = reviewForm.querySelector('textarea').value.trim();
+
+        if (!name || !rating || !review) {
+            alert("Please fill all review details.");
+            return;
+        }
+
+        const reviewCard = document.createElement("div");
+        reviewCard.className = "review-card";
+
+        const stars = "★".repeat(Number(rating));
+
+        reviewCard.innerHTML = `
+            <h3>${name.replace(/[&<>"']/g, "")}</h3>
+            <p class="stars">${stars}</p>
+            <p>${review.replace(/[&<>"']/g, "")}</p>
+        `;
+
+        const reviewSection = reviewForm.parentElement;
+        reviewSection.insertBefore(reviewCard, reviewForm);
+
+        reviewForm.reset();
+
+        alert("Thank you! Your review has been submitted.");
+    });
+}
