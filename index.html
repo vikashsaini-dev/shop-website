@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Demo Royal Store | Official Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">Demo ROYAL STORE</div>
+<button class="menu-toggle" id="menuToggle">
+    ☰
+</button>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#items">Items</a>
+            <a href="#timing">Hours</a>
+            <a href="#location">Location</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+<div class="demo-notice">
+    This is a Demo Website created for practice purposes.
+    All shop details are sample information.
+</div>
+    <!-- Home -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <img src="images/shop.jpg" alt="Our Shop" class="shop-image">
+            <p class="welcome">WELCOME TO ROYAL STORE</p>
+
+            <h1>Your Trusted<br>Local Shopping Place</h1>
+
+            <p>
+                Discover our store, explore available items
+                and visit us for friendly service.
+            </p>
+
+            <a href="#items" class="main-btn">
+                Explore Our Store
+            </a>
+        </div>
+
+    </section>
+<!-- Shop Gallery -->
+<section class="gallery">
+    <p class="small-heading">OUR SHOP PHOTOS</p>
+    <h2>Explore Our Store</h2>
+
+    <div class="shop-gallery">
+        <img src="images/shop.jpg" alt="Shop">
+        <img src="images/shop-inside.jpg" alt="Shop Interior">
+        <img src="images/shop-outside.jpg" alt="Shop Exterior">
+        <img src="images/shop-exterior.jpg" alt="Shop Exterior View">
+    </div>
+</section>
+<!-- Customer Reviews Section -->
+
+<section id="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <h3>Rahul Sharma</h3>
+            <p class="stars">★★★★★</p>
+            <p>Excellent quality products and great service!</p>
+        </div>
+
+        <div class="review-card">
+            <h3>Priya Verma</h3>
+            <p class="stars">★★★★★</p>
+            <p>Good shopping experience and reasonable prices.</p>
+        </div>
+
+        <div class="review-card">
+            <h3>Amit Kumar</h3>
+            <p class="stars">★★★★☆</p>
+            <p>Nice products and friendly service.</p>
+        </div>
+        <!-- Write a Review Form -->
+
+<div class="review-form">
+
+    <h3>Write Your Review</h3>
+
+    <input type="text" id="customerName"
+        placeholder="Enter Your Name">
+
+    <select id="customerRating">
+        <option value="5">5 Stars ★★★★★</option>
+        <option value="4">4 Stars ★★★★</option>
+        <option value="3">3 Stars ★★★</option>
+        <option value="2">2 Stars ★★</option>
+        <option value="1">1 Star ★</option>
+    </select>
+
+    <textarea id="customerReview"
+        placeholder="Write your review..."></textarea>
+
+    <button type="button" id="submitReview">
+        Submit Review
+    </button>
+
+</div>
+
+    </div>
+
+</section>
+    <!-- About -->
+    <section id="about" class="about">
+        <p class="small-heading">ABOUT OUR BUSINESS</p>
+        <h2>Welcome to Our Store</h2>
+
+        <p>
+            We are a local retail store focused on providing
+            useful products and friendly customer service.
+            Visit our shop and learn more about us.
+        </p>
+    </section>
+
+    <!-- Items -->
+    <section id="items" class="items-section">
+        <p class="small-heading">OUR STORE</p>
+        <h2>Available Categories</h2>
+   <!-- Category Filter -->
+
+<div class="category-filter">
+
+    <button onclick="filterCategory('all')">All</button>
+
+    <button onclick="filterCategory('grocery')">Grocery</button>
+
+    <button onclick="filterCategory('snacks')">Snacks</button>
+
+    <button onclick="filterCategory('household')">Household</button>
+
+    <button onclick="filterCategory('personal')">Personal Care</button>
+
+</div>     
+<!-- Search Items -->
+<div class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your items..."
+    >
+    <button type="button" id="searchBtn">Search</button>
+    <button type="button" id="clearBtn">Clear</button>
+</div>
+
+<p id="searchMessage"></p>
+        <div class="item-container">
+
+            <div class="item-card">
+    <h3>Grocery Items</h3>
+
+
+    <details>
+        <summary>View Items</summary>
+
+        <ol>
+            <li>Rice</li>
+            <li>Wheat Flour</li>
+            <li>Pulses</li>
+            <li>Sugar</li>
+            <li>Spices</li>
+        </ol>
+    </details>
+</div>
+
+          <div class="item-card">
+    <h3>Household Products</h3>
+
+
+    <details>
+        <summary>View Items</summary>
+
+        <ol>
+            <li>Washing Powder</li>
+            <li>Dishwashing Liquid</li>
+            <li>Floor Cleaner</li>
+            <li>Toilet Cleaner</li>
+            <li>Cleaning Brushes</li>
+            <li>Garbage Bags</li>
+            <li>Room Freshener</li>
+        </ol>
+    </details>
+</div>
+
+           <div class="item-card">
+    <h3>Personal Care</h3>
+
+
+    <details>
+        <summary>View Items</summary>
+
+        <ol>
+            <li>Shampoo</li>
+            <li>Toothpaste</li>
+            <li>Hair Oil</li>
+            <li>Bathing Soap</li>
+            <li>Face Wash</li>
+            <li>Body Lotion</li>
+            <li>Toothbrush</li>
+        </ol>
+    </details>
+</div>
+
+        </div>
+         <div class="item-card">
+    <h3>Snacks & Beverages</h3>
+
+
+    <details>
+        <summary>View Items</summary>
+
+        <ol>
+            <li>Potato Chips</li>
+            <li>Biscuits</li>
+            <li>Chocolates</li>
+            <li>Cold Drinks</li>
+            <li>Fruit Juice</li>
+            <li>Namkeen</li>
+            <li>Candy</li>
+        </ol>
+    </details>
+</div>
+
+        </div>
+    </section>
+
+   <!-- Opening Hours -->
+<section id="timing" class="hours">
+    <p class="small-heading">VISIT US</p>
+    <h2>Our Opening Hours</h2>
+
+    <div class="hours-box">
+        <p><strong>Monday - Friday</strong> : 8:00 AM - 9:00 PM</p>
+        <p><strong>Saturday</strong> : 8:00 AM - 9:00 PM</p>
+        <p><strong>Sunday</strong> : Closed</p>
+    </div>
+</section>
+
+    <!-- Location -->
+    <section id="location" class="location">
+        <p class="small-heading">FIND US</p>
+        <h2>Our Location</h2>
+        <p>Barrod,Near Bus Stand,VPO-Barrod, Kotputli-Behror, Rajasthan-301020</p>
+    </section>
+<!-- Contact -->
+<section id="contact" class="contact">
+    <p class="small-heading">GET IN TOUCH</p>
+    <h2>Contact Our Store</h2>
+
+    <p>Have any questions? Feel free to contact us.</p>
+
+    <div class="contact-buttons">
+        <a href="tel:+910000000000" class="contact-btn">
+            Call Us
+        </a>
+
+        <a href="https://wa.me/910000000000" class="contact-btn">
+            WhatsApp Us
+        </a>
+    </div>
+</section>
+
+   <!-- Footer -->
+<footer>
+    <h3>ROYAL STORE</h3>
+    <p>Your Trusted Local Shopping Place</p>
+    <p>Address: Barrod,Near Bus Stand VPO-Barrod, Kotputli-Behror</p>
+    <p>Contact: +91 0000000000</p>
+    <p>Copyright © 2026 Royal Store. All Rights Reserved.</p>
+</footer>
+<footer>
+
+<!-- Social Media Icons -->
+
+<div class="social-links">
+
+    <a href="#" target="_blank" title="Facebook">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="#" target="_blank" title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="#" target="_blank" title="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+    </a>
+
+</div>
+</footer>
+  
+<!-- Back to Top Button -->
+
+<button id="backToTop" title="Go to Top">
+    ↑
+</button>
+
+<!-- Image Preview Box -->
+
+<div id="imagePreview" class="image-preview">
+    <span id="closePreview">&times;</span>
+    <img id="previewImage" src="" alt="Image Preview">
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

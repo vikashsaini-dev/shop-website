@@ -1,0 +1,622 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fa;
+    color: #263247;
+    line-height: 1.7;
+}
+
+/* Header */
+.header {
+    background: #102b46;
+    color: white;
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 9px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e5bd72;
+}
+
+/* Hero */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #102b46, #244c70);
+    color: white;
+    text-align: left;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome,
+.small-heading {
+    color: #b58a45;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #c49a55;
+    color: #102b46;
+    padding: 13px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background: white;
+}
+
+/* Sections */
+section:not(.hero) {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #102b46;
+    margin-bottom: 20px;
+}
+
+.about p:last-child {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Items */
+.items-section {
+    background: #eef2f6;
+}
+
+.item-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.item-card {
+    background: white;
+    width: 280px;
+    padding: 35px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.item-card:hover {
+    transform: translateY(-7px);
+}
+
+.item-card h3 {
+    color: #102b46;
+    margin-bottom: 12px;
+}
+
+/* Hours */
+.hours {
+    background: white;
+}
+
+.hours p:not(.small-heading) {
+    margin: 8px 0;
+}
+
+/* Location */
+.location {
+    background: #eef2f6;
+}
+
+/* Contact */
+.contact {
+    background: white;
+}
+
+/* Footer */
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    section:not(.hero) {
+        padding: 55px 6%;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .item-card {
+        width: 100%;
+    }
+}
+/* Shop Hero Image */
+
+.shop-image {
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 25px;
+    border: 3px solid #c49a55;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}/* Shop Gallery Section */
+
+.gallery {
+    background: #eef2f6;
+}
+
+.shop-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.shop-gallery img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid white;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.shop-gallery img:hover {
+    transform: scale(1.05);
+}/* Contact Buttons */
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: #102b46;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #c49a55;
+    color: #102b46;
+    transform: translateY(-3px);
+}/* Opening Hours Design */
+
+.hours-box {
+    max-width: 600px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background: #eef2f6;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.hours-box p {
+    padding: 12px;
+    border-bottom: 1px solid #d5dce5;
+}
+
+.hours-box p:last-child {
+    border-bottom: none;
+}/* Category Item List */
+
+.item-card details {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.item-card summary {
+    background: #102b46;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+}
+
+.item-card details ol {
+    padding: 15px 15px 10px 35px;
+    line-height: 2;
+}
+
+.item-card details li {
+    border-bottom: 1px solid #eeeeee;
+}/* Demo Notice */
+
+.demo-notice {
+    background: #fff3cd;
+    color: #664d03;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}/* Search Items Design */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px auto;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 13px;
+    border: 2px solid #102b46;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 13px 20px;
+    background: #102b46;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #c49a55;
+    color: #102b46;
+}
+
+#searchMessage {
+    margin: 10px auto 20px;
+    font-weight: bold;
+}/* Mobile Menu Button */
+
+.menu-toggle {
+    display: none;
+    background: #102b46;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+}/* Mobile Navigation Menu */
+
+@media (max-width: 768px) {
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #102b46;
+        padding: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        color: white;
+        padding: 12px;
+        text-align: center;
+    }
+
+}/* Category Filter Design */
+
+.category-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px auto;
+}
+
+.category-filter button {
+    padding: 12px 20px;
+    background: #102b46;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.category-filter button:hover {
+    background: #c49a55;
+    color: #102b46;
+}/* Image Preview Design */
+
+.image-preview {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+.image-preview img {
+    width: auto;
+    height: auto;
+    max-width: 95%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 10px;
+    transform: none;
+}
+}
+
+#closePreview {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+/* Back to Top Button Design */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #102b46;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 999;
+}
+
+#backToTop:hover {
+    background: #c49a55;
+    color: #102b46;
+}/* Professional Footer Design */
+
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: #c49a55;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+footer p:last-child {
+    border-top: 1px solid #c49a55;
+    padding-top: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+/* Social Media Icons */
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #c49a55;
+    transform: scale(1.2);
+}
+/* Customer Reviews Design */
+
+#reviews {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+#reviews h2 {
+    color: #102b46;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.review-card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+}
+
+.review-card h3 {
+    color: #102b46;
+    margin-bottom: 10px;
+}
+
+.review-card .stars {
+    color: #c49a55;
+    font-size: 23px;
+    margin-bottom: 12px;
+}/* Customer Review Form */
+
+.review-form {
+    max-width: 500px;
+    margin: 40px auto 0;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.review-form h3 {
+    color: #102b46;
+    margin-bottom: 20px;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.review-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.review-form button {
+    width: 100%;
+    padding: 13px;
+    background: #102b46;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.review-form button:hover {
+    background: #c49a55;
+    color: #102b46;
+}
